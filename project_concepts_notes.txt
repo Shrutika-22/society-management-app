@@ -1,0 +1,9 @@
+Interview Question
+
+Why do we use JWT?
+
+Answer:
+
+JWT (JSON Web Token) is used for authentication and authorization. 
+After successful login, the server generates a token containing user information. 
+The client sends this token with each request, allowing protected APIs to verify the user's identity without storing session data on the server.
